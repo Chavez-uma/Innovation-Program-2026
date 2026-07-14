@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Innovation Ecology</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+<div id="bienvenida" class="modal">
+
+    <div class="modal-contenido">
+
+        <h2>Innova Aspersor</h2>
+
+        <p>
+            Este software permite supervisar y controlar un sistema de riego donde
+            cada aspersor está conectado a un microcontrolador que envía información
+             de humedad y temperatura a la aplicación web. Cada aspersor estara asignado
+             a una zona puede ser controlado de manera remota, permitiendo encender o 
+             apagar el riego según las necesidades del área verde.
+        </p>
+
+        <ul>
+            <li>💧 Monitoreo constante de la humedad.</li>
+            <li>🌡 Visualización de temperatura.</li>
+            <li>🚿 Control del aspersor.</li>
+            <li>⚙ Control de zonas verdes dentro de la institución educativa.</li>
+        </ul>
+<small>INNOVATION PROGRAM - 
+     Desarrollado por el equipo Innovation Ecology.</small>
+     <h2>
+
+     </h2>
+        <button id="cerrarModal">Ingresar al sistema</button>
+
+    </div>
+
+</div>
+
+<div id="modalDecision" class="modal">
+
+    <div class="modal-contenido">
+
+        <h2 id="tituloDecision">⚠ Atención</h2>
+
+        <p id="mensajeDecision">
+            Mensaje...
+        </p>
+
+        <button id="btnSi">Sí</button>
+        <button id="btnNo">No</button>
+
+    </div>
+
+</div>
+
+    <div id="sistema" class="contenedor">
+
+        <h1>Innovation Ecology</h1>
+
+        <p>Sistema Inteligente de Riego</p>
+<div class="inicio">
+    <button id="btnIniciar">▶ Iniciar prototipo</button>
+    <p id="estadoSimulacion">Prototipo detenido</p>
+
+</div>
+</div>
+        <div class="panel">
+<h2>🟢 Estado del sistema</h2>
+
+<p>Operativo</p>
+
+<hr>
+
+<h2>💧 Información del aspersor</h2>
+
+<p><strong>Humedad:</strong> <span id="humedad">42%</span></p>
+<div class="barra-humedad">
+    <div id="nivelHumedad"></div>
+</div>
+
+<p><strong>Temperatura:</strong> <span id="temperatura">24 °C</span></p>
+
+<p><strong>Estado:</strong> <span id="estado">Encendido</span></p>
+
+<hr>
+<hr>
+
+<h2>🕒 Última actualización</h2>
+
+<p id="hora">00:00:00</p>
+<h2>⚙ Modulos del Sistema</h2>
+
+<p>🔒 Control por zonas (Inhabilitado)</p>
+
+<p>🔒 Programación horaria (Inhabilitado)</p>
+    
+
+
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+<footer class="pie-pagina">
+
+    <p><strong>Innovation Ecology v2.0</strong></p>
+
+    <p>
+        Sistema Inteligente de Riego | Innovation Program 2026
+    </p>
+
+    <p>
+        Desarrollado por Innovation Ecology
+    </p>
+
+</footer>
+</body>
+
+</html>
